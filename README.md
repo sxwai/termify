@@ -1,7 +1,7 @@
 # termify
 A terminal-based music player that lets you stream music directly from YouTube or play your local audio files.
 
-Features
+## Features
 
 - Dual Music Sources – Stream tracks straight from YouTube or play local audio files right inside your terminal.
 - Real-Time Audio Visualizers – Switch between Spectrum, Mirror, and Waveform visualizers while listening.
