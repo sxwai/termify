@@ -1,5 +1,6 @@
 # termify
 A terminal-based music player that lets you stream music directly from YouTube or play your local audio files.
+<img width="1366" height="708" alt="image" src="https://github.com/user-attachments/assets/c3c25c0d-4e4b-4f70-b5fc-55a01a70e11e" />
 
 ## Features
 
